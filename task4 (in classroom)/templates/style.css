@@ -1,0 +1,81 @@
+/*
+מתכנתים: Or Salman & Nadine Jabareen
+
+תפקיד הקובץ: אחראי על העיצוב של שלושת דפי האתר.
+CSS זהו קובץ 
+ חיצוני ומשותף לדף הבית, לדף אודות ולדף צור קשר.
+*/
+
+/* עיצוב כללי של הדפים וביטול השוליים הרגילים. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+
+/* הכרטיס נמצא במרכז, והרוחב שלו לא עובר את רוחב המסך. */
+.book-card {
+  width: 375px;
+  max-width: 100%;
+  min-height: 420px;
+  margin: 20px auto;
+  padding: 10px 25px;
+  box-sizing: border-box;
+  background-color: #dbe5ec;
+  text-align: center;
+}
+
+/* עיצוב הכותרת הראשית של כל דף. */
+h1 {
+  margin: 0 0 24px;
+  font-size: 18px;
+  color: #1e4f65;
+}
+
+/* מרכוז תמונת הכריכה ושמירה על היחס המקורי שלה. */
+.book-card img {
+  display: block;
+  width: 120px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* עיצוב הכותרת עם שם המחבר. */
+h2 {
+  margin-top: 24px;
+  font-size: 13px;
+  color: #28546b;
+}
+
+/* עיצוב הטקסט והרווחים סביבו. */
+p {
+  margin: 35px 0 32px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* עיצוב הקרדיט שמופיע בדוגמה של המטלה. */
+footer {
+  font-size: 12px;
+  font-weight: bold;
+  color: #28546b;
+}
+
+/* מרכוז תפריט הניווט מעל התוכן. */
+.nav {
+  margin: 20px 0;
+  text-align: center;
+}
+
+/* עיצוב הקישורים והרווחים ביניהם. */
+.nav a {
+  margin: 0 10px;
+  color: #1e4f65;
+  text-decoration: none;
+}
+
+/* סימון הקישור כשהעכבר נמצא עליו. */
+.nav a:hover {
+  text-decoration: underline;
+}
